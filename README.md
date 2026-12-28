@@ -3,10 +3,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=pydevsg" alt="pydevsg" /> </p>
 
-- 💻 Software Engineer @[JPMorgan Chase & Co.](https://www.jpmorganchase.com/)
-
+- 💻 Quant Dev @[Jain Global](https://www.jainglobal.com/) | Ex SWE @[J.P. Morgan Chase](https://www.jpmorganchase.com/) 
 - 👨🏻‍💻 Google Summer of Code 2021,2020 | Outreachy 2021 | Google CodeIn 2019 Mentor @[Public Lab](https://publiclab.org/)🎈 
-
+- ☁️ AWS & Terraform Certified Developer Associate
 <!-- - 👨‍💻 All of my projects will be available at [http://pydevsg.github.io/](http://pydevsg.github.io/) -->
 
 - 🚀 My Open Source Journey from [HacktoberFest'18 to GSoC'20](https://medium.com/@jsdevsg/my-voyage-through-open-source-222176246487)
